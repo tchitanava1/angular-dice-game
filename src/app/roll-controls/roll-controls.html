@@ -1,1 +1,7 @@
-<p>roll-controls works!</p>
+<div class="controls">
+  <div class="label">
+    {{ isWin ? 'Win!' : 'Loss!' }}
+  </div>
+
+  <button type="button" (click)="onRollClick()">Roll!</button>
+</div>
